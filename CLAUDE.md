@@ -1,0 +1,27 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Commands
+
+```bash
+npm run dev      # Start development server at http://localhost:3000
+npm run build    # Build for production
+npm run lint     # Run ESLint
+```
+
+There is no test suite configured yet.
+
+## Stack
+
+- **Next.js 16** with the App Router (`src/app/`)
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS v4** (PostCSS-based, no `tailwind.config.js`)
+- **Geist** font family via `next/font/google`
+
+## Architecture
+
+This is a fresh Next.js App Router project. All routes live under `src/app/`. The root layout (`src/app/layout.tsx`) sets up the Geist font variables and a full-height flex column body. Global styles are in `src/app/globals.css`.
+
+The app is intended to become a **lifting diary** — a workout/exercise logging application. Current code is the default `create-next-app` scaffold; feature development starts from `src/app/page.tsx`.
