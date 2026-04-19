@@ -20,6 +20,14 @@ There is no test suite configured yet.
 - **Tailwind CSS v4** (PostCSS-based, no `tailwind.config.js`)
 - **Geist** font family via `next/font/google`
 
+## Documentation First
+
+**IMPORTANT:** Before generating any code, always consult the relevant documentation file in the `/docs` directory. Currently available:
+
+- `docs/ui.md` — UI guidelines and conventions
+
+Read the applicable doc(s) before writing or modifying any code to ensure consistency with established patterns and decisions.
+
 ## Architecture
 
 This is a fresh Next.js App Router project. All routes live under `src/app/`. The root layout (`src/app/layout.tsx`) sets up the Geist font variables and a full-height flex column body. Global styles are in `src/app/globals.css`.
