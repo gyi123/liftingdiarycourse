@@ -4,7 +4,10 @@
       "Bash(npm install:*)",
       "mcp__neon__describe_table_schema",
       "mcp__neon__run_sql_transaction",
-      "Bash(npm run *)"
+      "Bash(npm run *)",
+      "Bash(git checkout *)",
+      "Bash(git stash *)",
+      "Bash(npx shadcn@latest add input label --yes)"
     ]
   },
   "enabledMcpjsonServers": [

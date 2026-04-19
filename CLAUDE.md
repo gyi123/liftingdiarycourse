@@ -26,6 +26,8 @@ There is no test suite configured yet.
 
 - `docs/ui.md` — UI guidelines and conventions
 - `docs/data-fetching.md` — Data fetching rules (server components only, Drizzle ORM, user-scoped queries)
+- `docs/auth.md` — Authentication standards (Clerk, route protection, current user resolution)
+- `docs/data-mutations.md` — Data mutation standards (server actions, colocated `actions.ts`, Zod validation, no FormData)
 
 Read the applicable doc(s) before writing or modifying any code to ensure consistency with established patterns and decisions.
 
