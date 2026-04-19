@@ -25,6 +25,7 @@ There is no test suite configured yet.
 **IMPORTANT:** Before generating any code, always consult the relevant documentation file in the `/docs` directory. Currently available:
 
 - `docs/ui.md` — UI guidelines and conventions
+- `docs/data-fetching.md` — Data fetching rules (server components only, Drizzle ORM, user-scoped queries)
 
 Read the applicable doc(s) before writing or modifying any code to ensure consistency with established patterns and decisions.
 
